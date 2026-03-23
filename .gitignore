@@ -1,0 +1,11 @@
+# Build artifacts
+db
+build/
+*.o
+*.out
+
+# Database files
+*.db
+
+# OS-specific
+.DS_Store
